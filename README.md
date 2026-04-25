@@ -1,3 +1,4 @@
+<img width="674" height="550" alt="Снимок экрана 2026-04-25 в 21 47 11" src="https://github.com/user-attachments/assets/3c7f37ed-7e1c-44b0-ad63-396da65e820f" />
 # Survey App
 
 A minimal full-stack survey application built as a learning exercise with an AI coding assistant.
