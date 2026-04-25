@@ -38,7 +38,7 @@ function App() {
       <h1>Survey</h1>
       {questions.map(q => (
         <div key={q.id} className="question">
-          <label>{q.title}</label>
+          <label>{q.text}</label>
           {q.type === 'text' && (
             <input
               type="text"
